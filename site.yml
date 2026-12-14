@@ -1,0 +1,8 @@
+---
+- name: Configure managed hosts
+  hosts: all
+  gather_facts: true
+
+  tasks:
+    - name: Verify host connectivity
+      ansible.builtin.ping:
